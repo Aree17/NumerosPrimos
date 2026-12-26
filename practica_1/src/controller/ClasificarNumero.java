@@ -7,7 +7,7 @@ public class ClasificarNumero {
 
     public void MostrarNumero(){
         try {
-            String archivo="C:\\Users\\ASUS\\Documents\\3.TERCER CICLO\\ESTRUCTURA DE DATOS\\practica_1\\src\\data.txt";
+            String archivo="src/data.txt";
             BufferedReader contadorTotal = new BufferedReader(new FileReader(archivo));
             int totalNumeros = 0;
             while (contadorTotal.readLine() != null) 
